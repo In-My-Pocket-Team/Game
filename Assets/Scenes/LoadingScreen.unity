@@ -393,13 +393,17 @@ MonoBehaviour:
   displayImage: {fileID: 590255974}
   displayText: {fileID: 90906806}
   loadingTips:
+  - image: {fileID: 21300000, guid: 5c021a8a366a10949844a128106dfc1d, type: 3}
+    message: At Kristallnacht, I had gone to school on my own that day and it was
+      awful
   - image: {fileID: 21300000, guid: 0e5a11f0e36d5a245b3077fa5e6f5e81, type: 3}
-    message: This will have the start of the testimony....
+    message: They were vandalizing the school
   - image: {fileID: 21300000, guid: 7f943948c8206ff47bd0a02b7f861de1, type: 3}
-    message: next image with more.....
+    message: and this man had said to me..
   - image: {fileID: 21300000, guid: 0ab9fb16330b4f243a560d6872b1bec1, type: 3}
-    message: last image with the finale bit of information...
-  typingSpeed: 0.05
+    message: "\u201CYou\u2019d better go home because it\u2019ll be a long time until
+      you\u2019re back at school again.\u201D"
+  typingSpeed: 0.08
   readingTime: 2
 --- !u!4 &589308694
 Transform:
