@@ -43,7 +43,7 @@ using System.Collections;using System.Collections.Generic;using TMPro;using U
                 direction = Vector3.right;                rb.linearVelocity = direction * movespeed;
                 break;            case State.left:                direction = Vector3.back;                rb.linearVelocity = direction * movespeed;                break;            case State.idle:                rb.linearVelocity = Vector3.zero;                allow_input = true;                break;        }    }    public void ExecuteNextInput()    {        if (currentInputIndex < inputHistory.Count)        {            string currentAction = inputHistory[currentInputIndex];            Debug.Log($"Executing step {currentInputIndex + 1}: {currentAction}");            switch (currentAction)            {
                 //update to the next state to preform the player movement.
-                case "Up":                    currentState = State.up;                    break;                case "Down":                    currentState = State.down;                    break;                case "Right":                    currentState = State.right;                    break;                case "Left":                    currentState = State.left;                    break;                default:                    currentState = State.idle;                    break;            }            currentInputIndex++;        }        else        {            Debug.Log("All stored inputs have been successfully executed!");            currentState = State.idle;        }    }    public void ExecutePreviousInput()
+                case "Up":                    currentState = State.up;                    break;                case "Down":                    currentState = State.down;                    break;                case "Right":                    currentState = State.right;                    break;                case "Left":                    currentState = State.left;                    break;                default:                    currentState = State.idle;                    break;            }            currentInputIndex++;        }        else        {            Debug.Log("All stored inputs have been successfully executed!");            currentState = State.idle;            originalQueueText = null;        }    }    public void ExecutePreviousInput()
     {
         if (currentInputIndex > 0)
         {
@@ -81,7 +81,7 @@ using System.Collections;using System.Collections.Generic;using TMPro;using U
             currentState = State.idle;
             inputHistory.Clear();
             script.Reactivate();
-            
+            originalQueueText = null;
         }
     }
 }
